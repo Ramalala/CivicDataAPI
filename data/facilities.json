@@ -1,0 +1,30 @@
+[
+    {
+        "id": "fac-001",
+        "name": "Central City Clinic",
+        "category": "clinic",
+        "region": "Gauteng",
+        "address": "123 Main Road, City Centre",
+        "contact": {
+            "phone": "+27 11 000 0000",
+            "email": "[info@centralclinic.gov.za](mailto:info@centralclinic.gov.za)"
+        },
+        "opening_hours": "Mon–Fri 08:00–16:00"
+    },
+    {
+        "id": "fac-002",
+        "name": "Westside Public Library",
+        "category": "library",
+        "region": "Western Cape",
+        "address": "45 Library Lane",
+        "opening_hours": "Mon–Sat 09:00–17:00"
+    },
+    {
+        "id": "fac-003",
+        "name": "East Service Centre",
+        "category": "service_centre",
+        "region": "Gauteng",
+        "address": "78 Civic Avenue",
+        "opening_hours": "Mon–Fri 08:30–15:30"
+    }
+]
